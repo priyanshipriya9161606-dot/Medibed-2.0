@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet"
+href="assets/styles/medistyle.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<div class="hero-section">
+
+    <h1>
+        🏥 MediBed 2.0
+    </h1>
+
+    <h2 id="welcomeText">
+        Welcome
+    </h2>
+
+
+    <p class="admin-panel-text">
+
+    👨‍💼 Centralized Hospital Administration Panel
+
+</p>
+
+    <p class="tagline">
+
+        Real-Time Hospital Bed &
+        ICU Availability System
+
+
+
+    </p>
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="add-center">
+
+    <h2>Add Care Center</h2>
+
+    <input
+    id="centerName"
+    type="text"
+    placeholder="Center Name">
+
+    <input
+    id="centerCity"
+    type="text"
+    placeholder="City">
+
+    <input
+    id="centerBeds"
+    type="number"
+    placeholder="Beds">
+
+    <input
+    id="centerICU"
+    type="number"
+    placeholder="ICU Beds">
+
+    <button onclick="addCenter()">
+        Add Center
+    </button>
+
+</div>
+
+<div class="filter-row">
+
+<input
+id="searchBox"
+type="text"
+placeholder="Search Hospital..."
+onkeyup="searchCenter()">
+
+<input
+id="cityFilter"
+type="text"
+placeholder="Filter By City"
+onkeyup="filterCity()">
+
+<select id="resourceFilter">
+
+<option>
+All Resources
+</option>
+
+<option>
+General Bed
+</option>
+
+<option>
+ICU Bed
+</option>
+
+
+</select>
+
+</div>
+
+<div class="stats-container">
+
+    <div class="stat-card">
+
+        <h3 id="hospitalCount">
+            0
+        </h3>
+
+        <p>Total Hospitals</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h3 id="bedCount">
+            0
+        </h3>
+
+        <p>Available Beds</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h3 id="icuCount">
+            0
+        </h3>
+
+        <p>Available ICU</p>
+
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<div id="centerList"></div>
+
+<div class="stats-container">
+
+<div class="stat-card">
+
+<h3 id="pendingCount">0</h3>
+
+<p>Pending Requests</p>
+
+</div>
+
+<div class="stat-card">
+
+<h3 id="acceptedCount">0</h3>
+
+<p>Accepted Requests</p>
+
+</div>
+
+<div class="stat-card">
+
+<h3 id="rejectedCount">0</h3>
+
+<p>Rejected Requests</p>
+
+</div>
+
+</div>
+
+<h2 class="requests-heading">
+📋 Patient Requests
+</h2>
+
+
+<div id="adminRequests">
+
+No Requests Yet
+
+</div>
+
+
+
+
+
+        
+
+
+
+
+
+<button 
+
+class="logout-btn"
+onclick="logoutUser()">
+
+Logout
+
+</button>
+
+
+
+
+
+
+
+
+
+<script src="assets/scripts/medilogic.js"></script>
+
+</body>
+
+</html>

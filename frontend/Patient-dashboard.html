@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Patient Dashboard</title>
+
+<link rel="stylesheet"
+href="assets/styles/medistyle.css">
+
+</head>
+
+<body>
+<div class="patient-header">
+
+<h1>
+🏥 Patient Dashboard
+</h1>
+
+<h2 id="patientWelcome">
+Welcome
+</h2>
+
+<p class="patient-tagline">
+    Real-Time Hospital Bed & ICU Availability System
+</p>
+
+</div>
+
+<div class="stats-container">
+
+<div class="stat-card">
+
+<h3 id="portalHospitalCount">
+0
+</h3>
+
+<p>Total Hospitals</p>
+
+</div>
+
+<div class="stat-card">
+
+<h3 id="portalBedCount">
+0
+</h3>
+
+<p>Available Beds</p>
+
+</div>
+
+<div class="stat-card">
+
+<h3 id="portalICUCount">
+0
+</h3>
+
+<p>Available ICU Beds</p>
+
+</div>
+
+<div class="stat-card">
+
+<h3 id="requestCount">
+0
+</h3>
+
+<p>My Requests</p>
+
+</div>
+
+<div class="stat-card">
+
+<h3 id="patientStatus">
+🟢 Active
+</h3>
+
+
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+<p id="lastUpdated">
+
+Last Updated : --
+
+</p>
+
+<h2>
+🏥 Available Hospitals
+</h2>
+
+<input
+id="searchBox"
+type="text"
+placeholder="Search Hospital..."
+onkeyup="searchCenter()">
+
+
+
+<input
+id="cityFilter"
+type="text"
+placeholder="Filter By City"
+onkeyup="filterCity()">
+
+
+<select id="bedType">
+
+<option>All Resources</option>
+
+<option>General Bed</option>
+
+<option>ICU Bed</option>
+
+
+</select>
+
+
+
+
+
+<div id="centerContainer"></div>
+
+<h2 class="form-heading">
+📝 Resource Request Form
+</h2>
+
+<div class="bed-request-section">
+
+<input
+type="text"
+id="patientName"
+placeholder="Patient Name">
+
+<input
+type="text"
+id="patientPhone"
+placeholder="Phone Number">
+
+<select id="hospitalName">
+
+<option value="">
+Select Hospital
+</option>
+
+<option>AIIMS Gorakhpur</option>
+
+<option>Aryan Heart & Critical Care</option>
+
+<option>Fatima Hospital</option>
+
+<option>Rana Hospital Pvt Ltd</option>
+
+<option>Srijan Hospital</option>
+
+</select>
+
+<select id="resourceType">
+
+<option value="">
+Select Resource
+</option>
+
+<option>
+General Bed
+</option>
+
+<option>
+ICU Bed
+</option>
+
+</select>
+
+<input
+type="date"
+id="requiredDate">
+
+<textarea
+id="message"
+placeholder="Additional Message">
+</textarea>
+
+
+<div class="request-btn-box">
+
+<button
+onclick="submitBedRequest()">
+
+Submit Request
+
+</button>
+
+</div>
+
+</div>
+
+<h2 class="requests-heading">
+📋 My Requests
+</h2>
+
+<div id="requestHistory">
+
+    No Requests Yet
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<button
+class="logout-btn"
+onclick="logoutUser()">
+
+Logout
+
+</button>
+
+</div>
+
+<script src="assets/scripts/medilogic.js"></script>
+
+</body>
+
+</html>
